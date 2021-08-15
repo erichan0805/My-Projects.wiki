@@ -12,3 +12,11 @@
 ![](https://image.slidesharecdn.com/expressionsandstatements-140708093550-phpapp01/95/25-expressions-statements-136-638.jpg?cb=1404812225)
 
 ---
+
+## DOM vs CSS Selector
+
+---
+
+![](https://image.slidesharecdn.com/expressionsandstatements-140708093550-phpapp01/95/25-expressions-statements-138-638.jpg?cb=1404812225)
+
+---
